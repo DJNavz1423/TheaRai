@@ -22,7 +22,7 @@ class QrOrderController extends Controller
         $branchId = $this->getActiveBranchId();
 
         if (in_array($user->role, ['admin', 'dev', 'owner']) && !$branchId) {
-            return redirect('/admin/pos/select-branch');
+            return redirect()->route('admin.pos.select', ['redirect' => 'qr-orders']);
         }
 
         $activeBranch = DB::table('laravel.branches')

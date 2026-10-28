@@ -593,12 +593,15 @@ class PosController extends Controller{
     }
 
     // Saves the selected branch to the session and redirects to the POS
-    public function setBranch($id)
+    public function setBranch(Request $request, $id)
     {
         session(['active_pos_branch_id' => $id]);
-        
-        // Redirect back to the POS dashboard
-        return redirect('/cashier/pos'); 
+
+        if ($request->query('redirect') === 'qr-orders') {
+            return redirect()->route('admin.qr.orders');
+        }
+
+        return redirect()->route('cashier.pos');
     }
 
 
