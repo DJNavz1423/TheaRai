@@ -4,6 +4,8 @@ TheaRai Eatery is a Laravel 12 application for restaurant operations. Its fronte
 
 See [DEPLOYMENT.md](./DEPLOYMENT.md) for the production checklist and Ubuntu/Oracle Cloud VM deployment runbook.
 
+The PostgreSQL structure snapshot is in [database/schema.sql](./database/schema.sql). It contains table definitions only, not application records; update it when the database schema changes.
+
 ## Local development
 
 Requirements: PHP 8.2 or newer, Composer, PostgreSQL, and the PHP extensions required by Laravel and the installed Composer packages.
