@@ -45,6 +45,15 @@
 
         {{-- Navigation tabs --}}
 
+        <li class="{{ request()->routeIs('cashier.dashboard') ? 'active' : '' }}">
+          <a href="{{ route('cashier.dashboard') }}">
+          <span class="icon-wrapper">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3"><path d="M17,20q-0.43,0-0.71-0.29Q16,19.43 16,19V14q0-0.43 0.29-0.71T17,13h2q0.43,0 0.71,0.29T20,14v5q0,0.43-0.29,0.71T19,20H17Zm-6,0q-0.42,0-0.71-0.29Q10,19.43 10,19V5q0-0.43 0.29-0.71T11,4h2q0.43,0 0.71,0.29T14,5V19q0,0.43-0.29,0.71T13,20H11ZM5,20q-0.42,0-0.71-0.29Q4,19.43 4,19V10Q4,9.57 4.29,9.29T5,9H7Q7.43,9 7.71,9.29T8,10v9q0,0.43-0.29,0.71T7,20H5Z"/></svg>
+          </span>
+          <span class="nav-item">Dashboard</span>
+          </a>
+        </li>
+
         <li class="{{ request()->routeIs('cashier.pos') ? 'active' : '' }}">
           <a href="{{ url('/cashier/pos') }}">
           <span class="icon-wrapper">

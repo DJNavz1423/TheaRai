@@ -1,0 +1,164 @@
+.cashier-dashboard {
+  padding-bottom: 2rem;
+}
+
+.cashier-dashboard__heading,
+.cashier-dashboard__section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cashier-dashboard__heading {
+  margin-bottom: 1.5rem;
+}
+
+.cashier-dashboard__date {
+  color: var(--secondary);
+  margin-top: .35rem;
+}
+
+.cashier-dashboard__date span {
+  display: inline-block;
+  margin-left: .5rem;
+  color: var(--tertiary-dark);
+  font-size: .85rem;
+}
+
+.cashier-dashboard__pos-link {
+  display: inline-block;
+  padding: .7rem 1rem;
+  border-radius: 6px;
+  color: var(--light-pure);
+  background: var(--primary);
+  font-weight: 700;
+}
+
+.cashier-dashboard__summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cashier-dashboard__card,
+.cashier-dashboard__section {
+  padding: 1.25rem;
+  border: 1px solid var(--primary-border);
+  border-radius: 10px;
+  background: var(--light-pure);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .06);
+}
+
+.cashier-dashboard__card h2 {
+  color: var(--secondary);
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.cashier-dashboard__card p {
+  margin: .75rem 0 .4rem;
+  color: var(--quaternary-dark);
+  font-size: 1.6rem;
+  font-weight: 900;
+}
+
+.cashier-dashboard__card span,
+.cashier-dashboard__section-heading > span {
+  color: var(--secondary);
+  font-size: .85rem;
+}
+
+.cashier-dashboard__card--primary {
+  border-color: var(--primary);
+}
+
+.cashier-dashboard__section {
+  margin-bottom: 1.5rem;
+}
+
+.cashier-dashboard__section-heading {
+  margin-bottom: 1rem;
+  padding-bottom: .75rem;
+  border-bottom: 2px solid var(--primary-darker);
+}
+
+.cashier-dashboard__section-heading h2 {
+  color: var(--secondary);
+  font-size: 1.15rem;
+}
+
+.cashier-dashboard__section-heading a {
+  color: var(--primary-darker);
+  font-weight: 700;
+}
+
+.cashier-dashboard__payment-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 1rem;
+  align-items: center;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--primary-border);
+}
+
+.cashier-dashboard__payment-row:last-child {
+  border-bottom: 0;
+}
+
+.cashier-dashboard__payment-row span:nth-child(2) {
+  color: var(--secondary);
+  font-size: .9rem;
+}
+
+.cashier-dashboard__payment-row strong {
+  min-width: 8rem;
+  text-align: right;
+}
+
+.cashier-dashboard__table-wrap {
+  overflow-x: auto;
+}
+
+.cashier-dashboard__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cashier-dashboard__table th,
+.cashier-dashboard__table td {
+  padding: .85rem .65rem;
+  border-bottom: 1px solid var(--primary-border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.cashier-dashboard__table th {
+  color: var(--secondary);
+}
+
+.cashier-dashboard__table .cashier-dashboard__amount {
+  text-align: right;
+}
+
+.cashier-dashboard__empty {
+  padding: 1.5rem .5rem;
+  color: var(--secondary);
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .cashier-dashboard__heading,
+  .cashier-dashboard__section-heading {
+    align-items: flex-start;
+  }
+
+  .cashier-dashboard__payment-row {
+    grid-template-columns: 1fr auto;
+  }
+
+  .cashier-dashboard__payment-row strong {
+    grid-column: 2;
+  }
+}

@@ -36,6 +36,7 @@ use App\Http\Controllers\ManageBranchController;
 
 //waiter
 use App\Http\Controllers\WaiterController;
+use App\Http\Controllers\CashierDashboardController;
 
 Route::get('/', function(){ #if someone visits the main website, automatically send to login page
     return redirect('/login');
@@ -234,6 +235,10 @@ Route::middleware(['auth'])->group(function(){
 
     
     Route::prefix('cashier')->group(function(){
+        Route::get('/dashboard', [CashierDashboardController::class, 'index'])
+            ->middleware('role:staff')
+            ->name('cashier.dashboard');
+
         Route::get('/pos', [PosController::class, 'index'])
             ->middleware('role:admin|dev|owner|staff')
             ->name('cashier.pos');
